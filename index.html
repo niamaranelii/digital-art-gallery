@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>გალერეა | ციფრული მუზეუმი</title>
+  <link rel="stylesheet" href="lib/magnific-popup.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">ციფრული მუზეუმი</a>
+    <button id="menuBtn" type="button" aria-label="მენიუ">☰</button>
+    <nav id="menu">
+      <a href="index.html" class="active">გალერეა</a>
+      <a href="quiz.html">ქვიზი</a>
+      <a href="register.html">რეგისტრაცია</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="status" class="status" hidden></p>
+    <h1>ნამუშევრების კატალოგი</h1>
+    <form id="filters" class="filters">
+      <label>ძიება<input type="search" id="search" placeholder="სახელი..." autocomplete="off"></label>
+      <label>ეპოქა<select id="era"><option value="">ყველა</option></select></label>
+      <label>ავტორი<select id="artist"><option value="">ყველა</option></select></label>
+      <label>სტილი<select id="style"><option value="">ყველა</option></select></label>
+      <label>დალაგება<select id="sort">
+        <option value="old">ჯერ ძველი</option>
+        <option value="new">ჯერ ახალი</option>
+        <option value="title">ანბანით</option>
+      </select></label>
+      <button type="reset" class="secondary">გასუფთავება</button>
+    </form>
+    <p id="count"></p>
+    <div id="gallery" class="grid"></div>
+
+    <h2>მხატვრები</h2>
+    <button type="button" id="toggleArtists" class="secondary">მხატვრების ჩვენება / დამალვა</button>
+    <div id="artists" class="grid small"></div>
+  </main>
+
+  <footer>მარანელი ნია · BNSEC29-1 · სურათები: Wikimedia / Wikipedia</footer>
+
+  <script src="lib/jquery.min.js"></script>
+  <script src="lib/jquery.magnific-popup.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

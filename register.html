@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>რეგისტრაცია | ციფრული მუზეუმი</title>
+  <link rel="stylesheet" href="lib/magnific-popup.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">ციფრული მუზეუმი</a>
+    <button id="menuBtn" type="button" aria-label="მენიუ">☰</button>
+    <nav id="menu">
+      <a href="index.html">გალერეა</a>
+      <a href="quiz.html">ქვიზი</a>
+      <a href="register.html" class="active">რეგისტრაცია</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="status" class="status" hidden></p>
+    <h1>გამოფენაზე რეგისტრაცია</h1>
+    <div id="events" class="grid small"></div>
+    <form id="registerForm" class="box" novalidate>
+      <label>გამოფენა<select id="event"><option value="">აირჩიეთ</option></select><span class="error" id="eventError"></span></label>
+      <label>სახელი და გვარი<input type="text" id="name"><span class="error" id="nameError"></span></label>
+      <label>ელფოსტა<input type="email" id="email"><span class="error" id="emailError"></span></label>
+      <label>ტელეფონი<input type="tel" id="phone" placeholder="5XXXXXXXX"><span class="error" id="phoneError"></span></label>
+      <label>ვიზიტის თარიღი<input type="date" id="date"><span class="error" id="dateError"></span></label>
+      <label>ბილეთების რაოდენობა<input type="number" id="tickets" value="1" min="1" max="10"><span class="error" id="ticketsError"></span></label>
+      <label class="check"><input type="checkbox" id="agree"> ვეთანხმები მუზეუმის წესებს</label>
+      <span class="error" id="agreeError"></span>
+      <p id="total"></p>
+      <button type="submit" id="submitBtn" disabled>რეგისტრაცია</button>
+      <p id="success" class="success" hidden></p>
+    </form>
+    <h2>ჩემი რეგისტრაციები</h2>
+    <ul id="registrations" class="list"></ul>
+  </main>
+
+  <footer>მარანელი ნია · BNSEC29-1 · სურათები: Wikimedia / Wikipedia</footer>
+
+  <script src="lib/jquery.min.js"></script>
+  <script src="lib/jquery.magnific-popup.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

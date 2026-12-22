@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ქვიზი | ციფრული მუზეუმი</title>
+  <link rel="stylesheet" href="lib/magnific-popup.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">ციფრული მუზეუმი</a>
+    <button id="menuBtn" type="button" aria-label="მენიუ">☰</button>
+    <nav id="menu">
+      <a href="index.html">გალერეა</a>
+      <a href="quiz.html" class="active">ქვიზი</a>
+      <a href="register.html">რეგისტრაცია</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="status" class="status" hidden></p>
+    <h1>ხელოვნების ქვიზი</h1>
+    <section id="start" class="box">
+      <p>8 შემთხვევითი კითხვა. თითო სწორი პასუხი 1 ქულაა.</p>
+      <button type="button" id="startBtn" disabled>დაწყება</button>
+    </section>
+    <form id="quizForm" class="box" hidden>
+      <p id="progress"></p>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <button type="submit" id="nextBtn" disabled>შემდეგი</button>
+    </form>
+    <section id="result" class="box" hidden></section>
+    <h2>შენახული შედეგები</h2>
+    <p id="best"></p>
+    <ul id="history" class="list"></ul>
+    <button type="button" id="clearHistory" class="secondary">ისტორიის წაშლა</button>
+  </main>
+
+  <footer>მარანელი ნია · BNSEC29-1 · სურათები: Wikimedia / Wikipedia</footer>
+
+  <script src="lib/jquery.min.js"></script>
+  <script src="lib/jquery.magnific-popup.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "type": "painting",
+    "wiki": "Mona Lisa",
+    "title": "მონა ლიზა",
+    "artistId": 1,
+    "year": 1503,
+    "era": "რენესანსი",
+    "style": "მაღალი რენესანსი",
+    "museum": "ლუვრი, პარიზი"
+  },
+  {
+    "id": 2,
+    "type": "painting",
+    "wiki": "The Last Supper (Leonardo)",
+    "title": "საიდუმლო სერობა",
+    "artistId": 1,
+    "year": 1495,
+    "era": "რენესანსი",
+    "style": "მაღალი რენესანსი",
+    "museum": "სანტა-მარია-დელე-გრაციე, მილანი"
+  },
+  {
+    "id": 3,
+    "type": "painting",
+    "wiki": "The Birth of Venus",
+    "title": "ვენერას დაბადება",
+    "artistId": 2,
+    "year": 1485,
+    "era": "რენესანსი",
+    "style": "ადრეული რენესანსი",
+    "museum": "უფიცი, ფლორენცია"
+  },
+  {
+    "id": 4,
+    "type": "painting",
+    "wiki": "The School of Athens",
+    "title": "ათენის სკოლა",
+    "artistId": 3,
+    "year": 1509,
+    "era": "რენესანსი",
+    "style": "მაღალი რენესანსი",
+    "museum": "ვატიკანის მუზეუმები"
+  },
+  {
+    "id": 5,
+    "type": "painting",
+    "wiki": "The Night Watch",
+    "title": "ღამის გუშაგი",
+    "artistId": 4,
+    "year": 1642,
+    "era": "ბაროკო",
+    "style": "ბაროკო",
+    "museum": "რეიქსმუზეუმი, ამსტერდამი"
+  },
+  {
+    "id": 6,
+    "type": "painting",
+    "wiki": "Girl with a Pearl Earring",
+    "title": "გოგონა მარგალიტის საყურით",
+    "artistId": 5,
+    "year": 1665,
+    "era": "ბაროკო",
+    "style": "ბაროკო",
+    "museum": "მაურიცჰაუსი, ჰააგა"
+  },
+  {
+    "id": 7,
+    "type": "painting",
+    "wiki": "The Milkmaid (Vermeer)",
+    "title": "მერძევე ქალი",
+    "artistId": 5,
+    "year": 1658,
+    "era": "ბაროკო",
+    "style": "ბაროკო",
+    "museum": "რეიქსმუზეუმი, ამსტერდამი"
+  },
+  {
+    "id": 8,
+    "type": "painting",
+    "wiki": "Las Meninas",
+    "title": "მენინები",
+    "artistId": 6,
+    "year": 1656,
+    "era": "ბაროკო",
+    "style": "ბაროკო",
+    "museum": "პრადო, მადრიდი"
+  },
+  {
+    "id": 9,
+    "type": "painting",
+    "wiki": "The Swing (Fragonard)",
+    "title": "საქანელა",
+    "artistId": 7,
+    "year": 1767,
+    "era": "XVIII–XIX საუკუნე",
+    "style": "როკოკო",
+    "museum": "უოლესის კოლექცია, ლონდონი"
+  },
+  {
+    "id": 10,
+    "type": "painting",
+    "wiki": "Liberty Leading the People",
+    "title": "თავისუფლება ბარიკადებზე",
+    "artistId": 8,
+    "year": 1830,
+    "era": "XVIII–XIX საუკუნე",
+    "style": "რომანტიზმი",
+    "museum": "ლუვრი, პარიზი"
+  },
+  {
+    "id": 11,
+    "type": "painting",
+    "wiki": "Wanderer above the Sea of Fog",
+    "title": "მოგზაური ნისლის ზღვის ზემოთ",
+    "artistId": 9,
+    "year": 1818,
+    "era": "XVIII–XIX საუკუნე",
+    "style": "რომანტიზმი",
+    "museum": "ჰამბურგის კუნსთჰალე"
+  },
+  {
+    "id": 12,
+    "type": "painting",
+    "wiki": "Impression, Sunrise",
+    "title": "შთაბეჭდილება. მზის ამოსვლა",
+    "artistId": 10,
+    "year": 1872,
+    "era": "იმპრესიონიზმის ეპოქა",
+    "style": "იმპრესიონიზმი",
+    "museum": "მარმოტან-მონეს მუზეუმი, პარიზი"
+  },
+  {
+    "id": 13,
+    "type": "painting",
+    "wiki": "Bal du moulin de la Galette",
+    "title": "ბალი მულენ დე ლა გალეტში",
+    "artistId": 11,
+    "year": 1876,
+    "era": "იმპრესიონიზმის ეპოქა",
+    "style": "იმპრესიონიზმი",
+    "museum": "ორსეს მუზეუმი, პარიზი"
+  },
+  {
+    "id": 14,
+    "type": "painting",
+    "wiki": "The Starry Night",
+    "title": "ვარსკვლავებიანი ღამე",
+    "artistId": 12,
+    "year": 1889,
+    "era": "იმპრესიონიზმის ეპოქა",
+    "style": "პოსტიმპრესიონიზმი",
+    "museum": "MoMA, ნიუ-იორკი"
+  },
+  {
+    "id": 15,
+    "type": "painting",
+    "wiki": "Sunflowers (Van Gogh series)",
+    "title": "მზესუმზირები",
+    "artistId": 12,
+    "year": 1888,
+    "era": "იმპრესიონიზმის ეპოქა",
+    "style": "პოსტიმპრესიონიზმი",
+    "museum": "ეროვნული გალერეა, ლონდონი"
+  },
+  {
+    "id": 16,
+    "type": "painting",
+    "wiki": "A Sunday Afternoon on the Island of La Grande Jatte",
+    "title": "კვირა დღე გრანდ-ჟატის კუნძულზე",
+    "artistId": 13,
+    "year": 1884,
+    "era": "იმპრესიონიზმის ეპოქა",
+    "style": "პუანტილიზმი",
+    "museum": "ჩიკაგოს ხელოვნების ინსტიტუტი"
+  },
+  {
+    "id": 17,
+    "type": "print",
+    "wiki": "The Great Wave off Kanagawa",
+    "title": "დიდი ტალღა კანაგავასთან",
+    "artistId": 14,
+    "year": 1831,
+    "era": "XVIII–XIX საუკუნე",
+    "style": "უკიო-ე",
+    "museum": "გრავიურა, ინახება რამდენიმე მუზეუმში"
+  },
+  {
+    "id": 18,
+    "type": "painting",
+    "wiki": "The Kiss (Klimt)",
+    "title": "კოცნა",
+    "artistId": 15,
+    "year": 1907,
+    "era": "მოდერნი",
+    "style": "არ-ნუვო",
+    "museum": "ბელვედერი, ვენა"
+  },
+  {
+    "id": 19,
+    "type": "painting",
+    "wiki": "The Scream",
+    "title": "ყვირილი",
+    "artistId": 16,
+    "year": 1893,
+    "era": "მოდერნი",
+    "style": "ექსპრესიონიზმი",
+    "museum": "ეროვნული მუზეუმი, ოსლო"
+  }
+]
